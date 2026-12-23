@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Daksh Agarwal — AI Engineer building agents, voice AI and developer tools" width="100%" />
+  <img src="./assets/banner.svg?v=4" alt="Daksh Agarwal — AI Engineer building agents, voice AI and developer tools" width="100%" />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" alt="Animated terminal: daksh --whoami" width="88%" />
+  <img src="./assets/terminal.svg?v=4" alt="Animated terminal: daksh --whoami" width="88%" />
 </p>
 
 ## ⚡ Shipped and live
