@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354" role="img" aria-label="Terminal: daksh whoami — AI engineer, student at VIT Chennai, building agents, voice AI and DevOps tooling">
+  <defs>
+    <style>
+      .m{font-family:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;font-size:16px}
+      .p{fill:#7dd3fc}.c{fill:#e2e8f0}.k{fill:#a78bfa}.s{fill:#86efac}.d{fill:#94a3b8}.y{fill:#fcd34d}
+      .ln{opacity:0;animation:show .01s forwards}
+      .typ{animation:type 1.1s steps(40) forwards}
+      .cur{fill:#e2e8f0;animation:blink 1s steps(1) infinite}
+      @keyframes show{to{opacity:1}}
+      @keyframes type{from{width:0}to{width:820px}}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.ln{opacity:1;animation:none}.typ{animation:none;width:820px}}
+    </style>
+    <clipPath id="t1"><rect class="typ" x="40" y="70" height="24" width="0" style="animation-delay:.4s"/></clipPath>
+    <clipPath id="t2"><rect class="typ" x="40" y="232" height="24" width="0" style="animation-delay:4.2s"/></clipPath>
+  </defs>
+
+  <rect width="900" height="354" rx="14" fill="#0d1117"/>
+  <rect x=".5" y=".5" width="899" height="353" rx="14" fill="none" stroke="#30363d"/>
+  <rect width="900" height="40" rx="14" fill="#161b22"/>
+  <rect y="26" width="900" height="14" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text class="m d" x="450" y="25" text-anchor="middle" font-size="13">daksh@vit-chennai: ~</text>
+
+  <g clip-path="url(#t1)">
+    <text class="m" x="40" y="88"><tspan class="p">~</tspan><tspan class="k"> ❯ </tspan><tspan class="c">daksh --whoami</tspan></text>
+  </g>
+
+  <g class="ln" style="animation-delay:1.8s"><text class="m" x="40" y="122"><tspan class="d">role</tspan><tspan x="150" class="s">AI engineer · DevOps · full-stack</tspan></text></g>
+  <g class="ln" style="animation-delay:2.2s"><text class="m" x="40" y="148"><tspan class="d">studying</tspan><tspan x="150" class="c">B.Tech CSE, VIT Chennai (9+ CGPA)</tspan></text></g>
+  <g class="ln" style="animation-delay:2.6s"><text class="m" x="40" y="174"><tspan class="d">building</tspan><tspan x="150" class="c">phone agents, voice AI, edge apps on Cloudflare</tspan></text></g>
+  <g class="ln" style="animation-delay:3.0s"><text class="m" x="40" y="200"><tspan class="d">research</tspan><tspan x="150" class="c">tail recall in graph-based vector search</tspan></text></g>
+
+  <g clip-path="url(#t2)">
+    <text class="m" x="40" y="250"><tspan class="p">~</tspan><tspan class="k"> ❯ </tspan><tspan class="c">cat now.txt</tspan></text>
+  </g>
+  <g class="ln" style="animation-delay:5.4s"><text class="m" x="40" y="284"><tspan class="y">▸ </tspan><tspan class="c">Sarvam Year-End Hackathon — building a voice-first Indic agent</tspan></text></g>
+
+  <g class="ln" style="animation-delay:5.9s">
+    <text class="m" x="40" y="320"><tspan class="p">~</tspan><tspan class="k"> ❯ </tspan></text>
+    <rect class="cur" x="74" y="306" width="9" height="18"/>
+  </g>
+</svg>
