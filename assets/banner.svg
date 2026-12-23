@@ -60,13 +60,12 @@
     <text class="sans name" x="60" y="160" fill="url(#ink)">Daksh Agarwal</text>
 
     <g class="roleBox">
-      <rect x="64" y="186" width="470" height="44" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+      <rect x="64" y="186" width="540" height="44" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
       <text class="mono" x="82" y="215" fill="#a78bfa" font-size="22">&gt;</text>
       <text class="mono role r1" x="106" y="216">building AI agents that act</text>
       <text class="mono role r2" x="106" y="216">shipping voice &amp; multilingual AI</text>
       <text class="mono role r3" x="106" y="216">researching vector search (ANN)</text>
       <text class="mono role r4" x="106" y="216">running DevOps &amp; MLOps on the edge</text>
-      <rect class="caret" x="512" y="198" width="10" height="22" rx="2"/>
     </g>
 
     <text class="sans tag" x="64" y="276">B.Tech CSE @ VIT Chennai  ·  DevOps @ 180DC  ·  GDG Cloud  ·  Code-Y-Gen</text>
